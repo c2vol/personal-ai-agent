@@ -13,7 +13,10 @@ venv/
 # macOS
 .DS_Store
 
-# My tasks and the agent's drafts stay on my machine (they can be personal)
+# v1 agent's task queue and drafts (see v1-custom-agent-archive/); kept in case I run it again
 queue/
 output/
 logs/
+
+# Editor settings (PyCharm)
+.idea/
